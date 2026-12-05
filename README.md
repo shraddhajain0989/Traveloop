@@ -21,7 +21,7 @@ Traveloop is a personalized travel planning platform that helps users create mul
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React.js /  CSS 
+- React.js /  CSS
 
 ### Backend
 -  Flask 
